@@ -3259,6 +3259,7 @@ SetupTriggerPopup::onTouchTriggered - 0x21b300
 SetupTriggerPopup::postSetup - 0x220c70
 SetupTriggerPopup::preSetup - 0x220c50
 SetupTriggerPopup::refreshGroupVisibility - 0x21a0d0
+SetupTriggerPopup::registerIDNameInput - 0x223580
 SetupTriggerPopup::removeObjectFromGroup - 0x21a6a0
 SetupTriggerPopup::removeObjectFromPage - 0x21a520
 SetupTriggerPopup::resetDisabledValues - 0x21fc40
@@ -3269,6 +3270,7 @@ SetupTriggerPopup::shouldLimitValue - 0x21e5f0
 SetupTriggerPopup::toggleBG - 0x219a50
 SetupTriggerPopup::toggleCustomEaseRateVisibility - 0x2253c0
 SetupTriggerPopup::toggleDisableButtons - 0x21fd00
+SetupTriggerPopup::toggleLimitArrowValue - 0x2235b0
 SetupTriggerPopup::toggleLimitValue - 0x21e6b0
 SetupTriggerPopup::togglePageArrows - 0x219dd0
 SetupTriggerPopup::triggerArrowChanged - 0x21e290
@@ -3344,6 +3346,7 @@ GJDropDownLayer::disableUI - 0x6bb9c0
 GJDropDownLayer::enableUI - 0x6bb9e0
 GJDropDownLayer::init - 0x6bb990
 GJDropDownLayer::init - 0x6bb570
+AccountHelpLayer::~AccountHelpLayer - 0x9c4e0
 AccountHelpLayer::create - 0x9c250
 AccountHelpLayer::customSetup - 0x9c830
 AccountHelpLayer::layerHidden - 0x9d4e0
@@ -3380,6 +3383,7 @@ AccountLayer::onSync - 0x9ac50
 AccountLayer::showLoadingUI - 0x9b620
 AccountLayer::toggleUI - 0x9c090
 AccountLayer::updatePage - 0x9af10
+AccountLoginLayer::~AccountLoginLayer - 0x490e00
 AccountLoginLayer::create - 0x490e80
 AccountLoginLayer::registerWithTouchDispatcher - 0x492e60
 AccountLoginLayer::keyBackClicked - 0x492d20
@@ -3403,6 +3407,7 @@ AccountLoginLayer::resetLabel - 0x492b00
 AccountLoginLayer::resetLabels - 0x492a90
 AccountLoginLayer::showLoadingUI - 0x492c80
 AccountLoginLayer::toggleUI - 0x492df0
+AccountRegisterLayer::~AccountRegisterLayer - 0x48c030
 AccountRegisterLayer::create - 0x48c350
 AccountRegisterLayer::init - 0x48c590
 AccountRegisterLayer::registerWithTouchDispatcher - 0x4900b0
@@ -3435,6 +3440,8 @@ PagedListPopup::keyBackClicked - 0x95d310
 PagedListPopup::show - 0x95d260
 PagedListPopup::clearPageContent - 0x95d040
 PagedListPopup::onClose - 0x95d2e0
+AccountReviewPopup::~AccountReviewPopup - 0x9944f0
+AccountReviewPopup::create - 0x9945b0
 AccountReviewPopup::rebuildContent - 0x99bc10
 AccountReviewPopup::requestPage - 0x99bb00
 AccountReviewPopup::clearPageContent - 0x99bb90
@@ -3463,9 +3470,11 @@ AccountReviewPopup::adminCloseCaseFinished - 0x9a46c0
 AccountReviewPopup::adminCloseCaseFailed - 0x9a49a0
 AccountReviewPopup::buildFilterRows - 0x99d9f0
 AccountReviewPopup::buildReportedRows - 0x99be20
+AccountReviewPopup::init - 0x9948b0
 AccountReviewPopup::onHistoryJump - 0x9a1ff0
 AccountReviewPopup::onJumpRow - 0x9a19b0
 AccountReviewPopup::rebuildRows - 0x9a2140
+AchievementBar::~AchievementBar - 0x2435c0
 AchievementBar::create - 0x6f5630
 AchievementBar::setOpacity - 0x6f6f90
 AchievementBar::init - 0x6f56f0
@@ -3475,10 +3484,12 @@ TableViewCell::TableViewCell - 0x7037a0
 TableViewCell::~TableViewCell - 0x703aa0
 TableViewCell::updateVisibility - 0x703d30
 AchievementCell::AchievementCell - 0x236720
+AchievementCell::~AchievementCell - 0x2435c0
 AchievementCell::init - 0x236790
 AchievementCell::draw - 0x2367a0
 AchievementCell::loadFromDict - 0x228490
 AchievementCell::updateBGColor - 0x2298f0
+AchievementManager::~AchievementManager - 0x864140
 AchievementManager::sharedState - 0x80a730
 AchievementManager::init - 0x80a840
 AchievementManager::achievementForUnlock - 0x864530
@@ -3506,6 +3517,7 @@ AchievementManager::resetAchievement - 0x864d00
 AchievementManager::resetAchievements - 0x864f70
 AchievementManager::setup - 0x864090
 AchievementManager::storeAchievementUnlocks - 0x8638b0
+AchievementNotifier::~AchievementNotifier - 0x8aa760
 AchievementNotifier::sharedState - 0x8aa3f0
 AchievementNotifier::init - 0x8aa480
 AchievementNotifier::achievementDisplayFinished - 0x8aa610
@@ -3513,6 +3525,7 @@ AchievementNotifier::notifyAchievement - 0x8aa4b0
 AchievementNotifier::showNextAchievement - 0x8aa500
 AchievementNotifier::willSwitchToScene - 0x8aa660
 AchievementsLayer::AchievementsLayer - 0x35cd70
+AchievementsLayer::~AchievementsLayer - 0x35c5f0
 AchievementsLayer::create - 0x35c580
 AchievementsLayer::keyDown - 0x35cb30
 AchievementsLayer::customSetup - 0x35c670
@@ -4077,6 +4090,7 @@ ButtonSprite::setString - 0x5a280
 ButtonSprite::updateBGImage - 0x5a690
 ButtonSprite::updateSpriteBGSize - 0x599c0
 ButtonSprite::updateSpriteOffset - 0x5a7a0
+CameraTriggerGameObject::~CameraTriggerGameObject - 0x1d6190
 CameraTriggerGameObject::create - 0x1bed90
 CameraTriggerGameObject::triggerObject - 0x1beed0
 CameraTriggerGameObject::customObjectSetup - 0x1c3410
@@ -4603,6 +4617,7 @@ ControlSlotsPopup::onClose - 0x97c410
 ControlSlotsPopup::init - 0x97bd50
 ControlSlotsPopup::onLoad - 0x97c2a0
 ControlSlotsPopup::onSave - 0x97c130
+CountTriggerGameObject::~CountTriggerGameObject - 0x1d6190
 CountTriggerGameObject::create - 0x1b79c0
 CountTriggerGameObject::triggerObject - 0x1b7ae0
 CountTriggerGameObject::customObjectSetup - 0x1b7d50
@@ -4635,6 +4650,7 @@ CreateMenuItem::~CreateMenuItem - 0x609710
 CreateMenuItem::create - 0x603cd0
 CreateMenuItem::init - 0x603da0
 CreateParticlePopup::CreateParticlePopup - 0x46c450
+CreateParticlePopup::~CreateParticlePopup - 0x462910
 CreateParticlePopup::create - 0x462a80
 CreateParticlePopup::create - 0x462990
 CreateParticlePopup::create - 0x4629b0
@@ -4800,6 +4816,7 @@ CustomizeObjectLayer::updateCustomColorLabels - 0x1da0a0
 CustomizeObjectLayer::updateHSVButtons - 0x1d9d80
 CustomizeObjectLayer::updateKerningLabel - 0x1da350
 CustomizeObjectLayer::updateSelected - 0x1daef0
+CustomizeObjectSettingsPopup::~CustomizeObjectSettingsPopup - 0x1e730
 CustomizeObjectSettingsPopup::create - 0x1dab50
 CustomizeObjectSettingsPopup::onClose - 0x1dc090
 CustomizeObjectSettingsPopup::onCustomToggleTriggerValue - 0x1dc020
@@ -5096,6 +5113,7 @@ DungeonBarsSprite::create - 0x49dba0
 DungeonBarsSprite::init - 0x4a1490
 DungeonBarsSprite::visit - 0x4a1510
 DungeonBarsSprite::animateOutBars - 0x49fe70
+EasingSelectPopup::~EasingSelectPopup - 0x8dcc20
 EasingSelectPopup::update - 0x8dd900
 EasingSelectPopup::onClose - 0x8dde20
 EasingSelectPopup::valueDidChange - 0x8dd840
@@ -5110,6 +5128,7 @@ EditButtonBar::onLeft - 0x6b49d0
 EditButtonBar::onRight - 0x6b4a50
 EditButtonBar::reloadItems - 0x6b48c0
 EditButtonBar::updateDotState - 0x6b4b70
+EditGameObjectPopup::~EditGameObjectPopup - 0x297680
 EditGameObjectPopup::init - 0x297810
 EditLevelLayer::~EditLevelLayer - 0x1dca60
 EditLevelLayer::create - 0x1dcb70
@@ -5183,15 +5202,22 @@ EditorCommandsPopup::init - 0x8de090
 EditorCommandsPopup::layoutCommandButtons - 0x8deb00
 EditorCommandsPopup::onCommand - 0x8decd0
 GJOptionsLayer::~GJOptionsLayer - 0x286680
+GJOptionsLayer::create - 0x286700
 GJOptionsLayer::setupOptions - 0x287050
 GJOptionsLayer::addGVToggle - 0x2871c0
 GJOptionsLayer::addToggle - 0x287820
+GJOptionsLayer::addToggleInternal - 0x287300
+GJOptionsLayer::countForPage - 0x288170
 GJOptionsLayer::goToPage - 0x286bb0
+GJOptionsLayer::incrementCountForPage - 0x287c80
+GJOptionsLayer::infoKey - 0x287f80
 GJOptionsLayer::init - 0x286850
 GJOptionsLayer::layerKey - 0x2882b0
 GJOptionsLayer::nextPosition - 0x287830
 GJOptionsLayer::objectKey - 0x288290
+GJOptionsLayer::objectsForPage - 0x287da0
 GJOptionsLayer::offsetToNextPage - 0x287020
+GJOptionsLayer::onInfo - 0x287fa0
 GJOptionsLayer::onNextPage - 0x286b90
 GJOptionsLayer::onPrevPage - 0x286b70
 GJOptionsLayer::onToggle - 0x287b30
@@ -5658,6 +5684,7 @@ EditorUI::zoomGameLayer - 0x11ff0
 EditorUI::zoomIn - 0x89b0
 EditorUI::zoomOut - 0x8a90
 EditorUI::editObjectOptions - 0x19d70
+EditTriggersPopup::~EditTriggersPopup - 0x285880
 EditTriggersPopup::determineStartValues - 0x285cd0
 EditTriggersPopup::onClose - 0x285ce0
 EditTriggersPopup::init - 0x285a10
@@ -6302,6 +6329,7 @@ GameLevelOptionsLayer::~GameLevelOptionsLayer - 0x29f450
 GameLevelOptionsLayer::setupOptions - 0x29fb20
 GameLevelOptionsLayer::didToggle - 0x29fc40
 GameLevelOptionsLayer::FLAlert_Clicked - 0x2a0220
+GameLevelOptionsLayer::toggleLDM - 0x2a00c0
 GameManager::sharedState - 0x35fe10
 GameManager::update - 0x376520
 GameManager::init - 0x35fe70
@@ -8159,6 +8187,7 @@ HSVLiveOverlay::determineStartValues - 0x254e70
 HSVLiveOverlay::init - 0x254a10
 HSVLiveOverlay::onSelectTab - 0x254f60
 HSVLiveOverlay::toggleControls - 0x255250
+HSVWidgetPopup::~HSVWidgetPopup - 0x41c4f0
 HSVWidgetPopup::create - 0x41c570
 HSVWidgetPopup::keyBackClicked - 0x41cf40
 HSVWidgetPopup::init - 0x41c7c0
@@ -9721,6 +9750,7 @@ ParticleGameObject::updateParticleAngle - 0x192610
 ParticleGameObject::updateParticlePreviewArtOpacity - 0x192c50
 ParticleGameObject::updateParticleScale - 0x192aa0
 ParticleGameObject::updateParticleStruct - 0x192180
+ParticlePreviewLayer::~ParticlePreviewLayer - 0x144eb0
 ParticlePreviewLayer::create - 0x4674d0
 ParticlePreviewLayer::draw - 0x46bf70
 ParticlePreviewLayer::visit - 0x46bdf0
@@ -10760,6 +10790,7 @@ SetupAdvFollowRetargetPopup::valueDidChange - 0x2f6870
 SetupAnimationPopup::determineStartValues - 0x3bec80
 SetupAnimationPopup::onClose - 0x3bf0a0
 SetupAnimationPopup::textChanged - 0x3bee10
+SetupAnimationPopup::init - 0x3bdec0
 SetupAnimationPopup::onAnimationIDArrow - 0x3be9a0
 SetupAnimationPopup::updateAnimationID - 0x3bed70
 SetupAnimationPopup::updateTargetID - 0x3befe0
@@ -10807,9 +10838,11 @@ SetupAudioTriggerPopup::addTimeControls - 0x4af9d0
 SetupAudioTriggerPopup::onProxMode - 0x4b0a70
 SetupAudioTriggerPopup::updateSpecialGroup - 0x4b0b30
 SetupBGSpeedTrigger::init - 0x50c130
+SetupCameraEdgePopup::create - 0x648410
 SetupCameraEdgePopup::determineStartValues - 0x649170
 SetupCameraEdgePopup::onClose - 0x649410
 SetupCameraEdgePopup::textChanged - 0x649300
+SetupCameraEdgePopup::init - 0x648530
 SetupCameraEdgePopup::onCameraEdge - 0x648fa0
 SetupCameraEdgePopup::onUnlockEdge - 0x6490d0
 SetupCameraEdgePopup::updateTargetID - 0x649260
@@ -10859,6 +10892,7 @@ SetupCollisionTriggerPopup::updateDefaultTriggerValues - 0x380de0
 SetupCollisionTriggerPopup::valueDidChange - 0x380a60
 SetupCollisionTriggerPopup::init - 0x380380
 SetupCollisionTriggerPopup::updateSpecialNodes - 0x380aa0
+SetupCountTriggerPopup::create - 0x2a92e0
 SetupCountTriggerPopup::valueDidChange - 0x2a9970
 SetupCountTriggerPopup::init - 0x2a93f0
 SetupDashRingPopup::init - 0x5b3560
@@ -11008,6 +11042,7 @@ SetupObjectOptionsPopup::onReverse - 0x305cb0
 SetupObjectOptionsPopup::onSinglePlayerTouch - 0x3052f0
 SetupObjectOptionsPopup::onToggleAreaParent - 0x305140
 SetupObjectOptionsPopup::onToggleGroupParent - 0x3050b0
+SetupObjectTogglePopup::create - 0x35efa0
 SetupObjectTogglePopup::onClose - 0x35fbb0
 SetupObjectTogglePopup::valueDidChange - 0x35fb30
 SetupObjectTogglePopup::init - 0x35f0b0
@@ -11090,6 +11125,7 @@ SetupRandAdvTriggerPopup::onRemoveFromGroup - 0x37a320
 SetupRandAdvTriggerPopup::removeGroupID - 0x37a110
 SetupRandAdvTriggerPopup::removeGroupIDFromObject - 0x37a290
 SetupRandAdvTriggerPopup::updateGroupIDButtons - 0x379420
+SetupRandTriggerPopup::create - 0x6b8ce0
 SetupRandTriggerPopup::determineStartValues - 0x6b9c80
 SetupRandTriggerPopup::onClose - 0x6ba260
 SetupRandTriggerPopup::textChanged - 0x6b9e30
@@ -11114,6 +11150,7 @@ SetupRotateCommandPopup::updateControlVisibility - 0x2700
 SetupRotateGameplayPopup::onPlusButton - 0x878d60
 SetupRotateGameplayPopup::valueDidChange - 0x878e10
 SetupRotateGameplayPopup::init - 0x878310
+SetupRotatePopup::~SetupRotatePopup - 0x1e730
 SetupRotatePopup::onClose - 0x66e890
 SetupRotatePopup::onCustomToggleTriggerValue - 0x66e910
 SetupRotatePopup::init - 0x66e300
@@ -11141,6 +11178,7 @@ SetupSFXPopup::createSFXWidget - 0x4b2f10
 SetupSFXPopup::init - 0x4b1ae0
 SetupSFXPopup::onBrowseSFX - 0x4b2ea0
 SetupSFXPopup::updateLength - 0x4b35c0
+SetupShaderEffectPopup::~SetupShaderEffectPopup - 0x2b2980
 SetupShaderEffectPopup::create - 0x2b2cb0
 SetupShaderEffectPopup::toggleGroup - 0x2bd650
 SetupShaderEffectPopup::onClose - 0x2bd690
@@ -11246,6 +11284,7 @@ SetupTimeWarpPopup::init - 0x5019b0
 SetupTimeWarpPopup::sliderChanged - 0x501de0
 SetupTimeWarpPopup::updateTimeWarp - 0x502040
 SetupTimeWarpPopup::updateTimeWarpLabel - 0x501ef0
+SetupTouchTogglePopup::~SetupTouchTogglePopup - 0x2a6a20
 SetupTouchTogglePopup::create - 0x2a6aa0
 SetupTouchTogglePopup::determineStartValues - 0x2a7810
 SetupTouchTogglePopup::onClose - 0x2a7b50
@@ -11257,6 +11296,7 @@ SetupTouchTogglePopup::onHoldMode - 0x2a7550
 SetupTouchTogglePopup::onTouchMode - 0x2a75e0
 SetupTouchTogglePopup::updateTextInputLabel - 0x2a7440
 SetupTransformPopup::init - 0x384d10
+SetupZoomTriggerPopup::create - 0x30c480
 SetupZoomTriggerPopup::determineStartValues - 0x30c9c0
 SetupZoomTriggerPopup::onClose - 0x30c9d0
 SetupZoomTriggerPopup::init - 0x30c590
