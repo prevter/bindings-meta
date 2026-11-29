@@ -4572,6 +4572,7 @@ CommentCell::onViewProfile - 0x1e93c0
 CommentCell::updateBGColor - 0x1dbe34
 CommentCell::updateBulkToggle - 0x1e2574
 CommentCell::updateLabelValues - 0x1e9ba0
+CommentOptionsPopup::~CommentOptionsPopup - 0x844854
 CommentOptionsPopup::create - 0x844a64
 CommentOptionsPopup::keyBackClicked - 0x8456a8
 CommentOptionsPopup::onClose - 0x84566c
@@ -8166,6 +8167,7 @@ HardStreak::~HardStreak - 0x5cf54
 HardStreak::create - 0x5cfe0
 HardStreak::init - 0x5d0a8
 HardStreak::addPoint - 0x5dbbc
+HardStreak::appendQuad - 0x5dc68
 HardStreak::clearAboveXPos - 0x5df34
 HardStreak::clearBehindXPos - 0x5de9c
 HardStreak::createDuplicate - 0x5e118
@@ -8254,8 +8256,13 @@ InfoLayer::getRealID - 0x789314
 InfoLayer::getSpriteButton - 0x787d30
 InfoLayer::init - 0x785518
 InfoLayer::loadPage - 0x788228
+InfoLayer::onBulkDelete - 0x78b434
+InfoLayer::onBulkSelectAll - 0x78b074
+InfoLayer::onClose - 0x787c34
 InfoLayer::onComment - 0x7876cc
+InfoLayer::onCommentCellToggled - 0x78aa78
 InfoLayer::onCopyLevelID - 0x7893a4
+InfoLayer::onGetComments - 0x7881c8
 InfoLayer::onLevelInfo - 0x7889a8
 InfoLayer::onMore - 0x787318
 InfoLayer::onNextPage - 0x787cbc
@@ -8270,6 +8277,7 @@ InfoLayer::setupCommentsBrowser - 0x788630
 InfoLayer::setupLevelInfo - 0x787388
 InfoLayer::toggleCommentMode - 0x787e18
 InfoLayer::toggleExtendedMode - 0x787ef8
+InfoLayer::toggleModRoom - 0x788080
 InfoLayer::toggleSmallCommentMode - 0x787f28
 InfoLayer::updateCommentModeButtons - 0x788124
 InfoLayer::updateLevelsLabel - 0x78a294
@@ -11233,6 +11241,8 @@ SetupSmartBlockLayer::onPasteTemplate - 0x440af4
 SetupSmartBlockLayer::onReferenceOnly - 0x440f14
 SetupSmartBlockLayer::onSelectPremade - 0x440a88
 SetupSmartBlockLayer::onSelectTemplate - 0x440ad0
+SetupSmartTemplateLayer::~SetupSmartTemplateLayer - 0x4411e4
+SetupSmartTemplateLayer::create - 0x4413dc
 SetupSmartTemplateLayer::keyBackClicked - 0x44252c
 SetupSmartTemplateLayer::FLAlert_Clicked - 0x4421d0
 SetupSmartTemplateLayer::textInputOpened - 0x442420
@@ -11651,9 +11661,12 @@ SongsLayer::customSetup - 0x46dd7c
 SongTriggerGameObject::create - 0x16cefc
 SongTriggerGameObject::customObjectSetup - 0x16d7e0
 SongTriggerGameObject::getSaveString - 0x16d090
+SongUsagePopup::~SongUsagePopup - 0x84ff94
+SongUsagePopup::create - 0x850190
 SongUsagePopup::keyBackClicked - 0x851cac
 SongUsagePopup::songUsageFinished - 0x850824
 SongUsagePopup::songUsageFailed - 0x851b24
+SongUsagePopup::init - 0x85022c
 SoundPackDescPopup::create - 0x7dfa6c
 SoundPackDescPopup::keyBackClicked - 0x7e2c3c
 SoundPackDescPopup::onClose - 0x7e2be0
