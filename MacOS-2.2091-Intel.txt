@@ -3180,6 +3180,7 @@ FLAlertLayer::keyDown - 0x494be0
 FLAlertLayer::show - 0x4950e0
 FLAlertLayer::textInputShouldOffset - 0x495380
 FLAlertLayer::textInputReturn - 0x495510
+FLAlertLayer::addCloseButton - 0x494ac0
 FLAlertLayer::incrementForcePrio - 0x4949f0
 FLAlertLayer::init - 0x494910
 FLAlertLayer::init - 0x493e30
@@ -4150,6 +4151,7 @@ CCCountdown::init - 0x8addf0
 CCCountdown::setOpacity - 0x8ae1b0
 CCCountdown::lapFinished - 0x8ae0a0
 CCCountdown::startTimerWithSeconds - 0x8ae020
+CCCounterLabel::~CCCounterLabel - 0x5125e0
 CCCounterLabel::create - 0x512610
 CCCounterLabel::calculateStepSize - 0x512940
 CCCounterLabel::disableCounter - 0x512890
@@ -4541,6 +4543,7 @@ ColorSelectPopup::onUpdateCopyColor - 0x807510
 ColorSelectPopup::onUpdateCustomColor - 0x807240
 ColorSelectPopup::selectColor - 0x8068f0
 ColorSelectPopup::sliderChanged - 0x806580
+ColorSelectPopup::updateColorLabels - 0x808310
 ColorSelectPopup::updateColorValue - 0x808240
 ColorSelectPopup::updateCopyColor - 0x80a0e0
 ColorSelectPopup::updateCopyColorTextInputLabel - 0x8076b0
@@ -4960,6 +4963,7 @@ DailyLevelNode::onSkipLevel - 0x217ab0
 DailyLevelNode::showSkipButton - 0x216190
 DailyLevelNode::updateTimeLabel - 0x216020
 DailyLevelPage::DailyLevelPage - 0x217cd0
+DailyLevelPage::~DailyLevelPage - 0x2147f0
 DailyLevelPage::create - 0x214870
 DailyLevelPage::registerWithTouchDispatcher - 0x2169a0
 DailyLevelPage::keyBackClicked - 0x216910
@@ -5373,8 +5377,11 @@ EditorSoundsLayer::textChanged - 0x8fed70
 EditorSoundsLayer::showTab - 0x8fe8d0
 EditorSoundsLayer::buildContentForTab - 0x8fe0c0
 EditorSoundsLayer::onActionRow - 0x8fe850
+EditorSoundsSettingsPopup::~EditorSoundsSettingsPopup - 0x1fd040
+EditorSoundsSettingsPopup::create - 0x8ff3e0
 EditorSoundsSettingsPopup::keyBackClicked - 0x8ffde0
 EditorSoundsSettingsPopup::FLAlert_Clicked - 0x8ffd10
+EditorSoundsSettingsPopup::init - 0x8ff5f0
 GameObjectEditorState::loadValues - 0x6404b0
 EditorUI::EditorUI - 0x1a900
 EditorUI::~EditorUI - 0x5190
@@ -7490,6 +7497,7 @@ GJGameLevel::canEncode - 0x58bf40
 GJGameLevel::init - 0x583420
 GJGameLevel::addPlaytime - 0x5870e0
 GJGameLevel::areCoinsVerified - 0x58c1b0
+GJGameLevel::clearPlatformerSave - 0x5839a0
 GJGameLevel::copyLevelInfo - 0x588200
 GJGameLevel::dataLoaded - 0x588fb0
 GJGameLevel::dtBumpRun - 0x585850
@@ -7780,6 +7788,7 @@ GJPathRewardPopup::keyBackClicked - 0x2ee280
 GJPathRewardPopup::closePopup - 0x2ee220
 GJPathRewardPopup::init - 0x2edc60
 GJPathRewardPopup::onClaim - 0x2ee0f0
+GJPathsLayer::~GJPathsLayer - 0x2e8c80
 GJPathsLayer::create - 0x2e8d00
 GJPathsLayer::nameForPath - 0x2e8b20
 GJPathsLayer::init - 0x2e8f00
@@ -8079,6 +8088,7 @@ GJTransformControl::spriteByTag - 0x6447c0
 GJTransformControl::updateAnchorSprite - 0x6478c0
 GJTransformControl::updateButtons - 0x6447e0
 GJTransformControl::updateMinMaxPositions - 0x6477c0
+GJUINode::~GJUINode - 0x56a80
 GJUINode::create - 0x4c26d0
 GJUINode::draw - 0x4c6d80
 GJUINode::activeRangeTouchTest - 0x4c6c30
@@ -8109,6 +8119,7 @@ GJUnlockableItem::init - 0x56750
 GJUserMessage::create - 0x58d240
 GJUserMessage::create - 0x568190
 GJUserMessage::init - 0x58d2e0
+GJUserScore::~GJUserScore - 0x58cd00
 GJUserScore::create - 0x575270
 GJUserScore::create - 0x5448c0
 GJUserScore::init - 0x58cd30
@@ -8415,6 +8426,7 @@ LevelAreaInnerLayer::playStep1 - 0x268060
 LevelAreaInnerLayer::showFloor1CompleteDialog - 0x2679f0
 LevelAreaInnerLayer::tryResumeTowerMusic - 0x267380
 LevelAreaInnerLayer::tryShowAd - 0x267f30
+LevelAreaLayer::~LevelAreaLayer - 0x263ad0
 LevelAreaLayer::addTorch - 0x2651b0
 LevelAreaLayer::create - 0x263e10
 LevelAreaLayer::scene - 0x263d20
@@ -8792,6 +8804,7 @@ LevelLeaderboard::onUpdate - 0x3c8410
 LevelLeaderboard::reloadLeaderboard - 0x3c8d20
 LevelLeaderboard::setupLeaderboard - 0x3c8750
 LevelListCell::LevelListCell - 0x243150
+LevelListCell::~LevelListCell - 0x242e60
 LevelListCell::create - 0x243080
 LevelListCell::init - 0x2431d0
 LevelListCell::draw - 0x243340
@@ -8898,13 +8911,20 @@ LevelSearchLayer::init - 0x704400
 LevelSearchLayer::onBack - 0x7080d0
 LevelSearchLayer::onClearFreeSearch - 0x707360
 LevelSearchLayer::onClose - 0x708eb0
-LevelSearchLayer::onFriends - 0x707790
+LevelSearchLayer::onFollowed - 0x707790
+LevelSearchLayer::onFriends - 0x707800
+LevelSearchLayer::onHyped - 0x707560
+LevelSearchLayer::onLatestStars - 0x707720
+LevelSearchLayer::onMagic - 0x7076b0
 LevelSearchLayer::onMoreOptions - 0x706cd0
+LevelSearchLayer::onMostDownloaded - 0x707480
+LevelSearchLayer::onMostLikes - 0x7074f0
+LevelSearchLayer::onMostRecent - 0x707640
 LevelSearchLayer::onSearch - 0x7070c0
 LevelSearchLayer::onSearchMode - 0x706cf0
 LevelSearchLayer::onSearchUser - 0x707230
 LevelSearchLayer::onSpecialDemon - 0x707d50
-LevelSearchLayer::onStarAward - 0x707800
+LevelSearchLayer::onTrending - 0x7075d0
 LevelSearchLayer::toggleDifficulty - 0x707870
 LevelSearchLayer::toggleDifficultyNum - 0x708120
 LevelSearchLayer::toggleNoStar - 0x708000
@@ -8932,6 +8952,7 @@ LevelSelectLayer::onPrev - 0x4201f0
 LevelSelectLayer::tryShowAd - 0x4203c0
 LevelSelectLayer::updateDeathButton - 0x420330
 LevelSettingsLayer::LevelSettingsLayer - 0x25e3f0
+LevelSettingsLayer::~LevelSettingsLayer - 0x2555d0
 LevelSettingsLayer::create - 0x255650
 LevelSettingsLayer::registerWithTouchDispatcher - 0x258c00
 LevelSettingsLayer::keyBackClicked - 0x2595f0
@@ -9389,6 +9410,7 @@ MusicChangelogPopup::buildContent - 0x9576b0
 MusicChangelogPopup::init - 0x957680
 MusicDelegateHandler::create - 0x649bb0
 MusicDelegateHandler::init - 0x649c30
+MusicDownloadManager::~MusicDownloadManager - 0x64b2f0
 MusicDownloadManager::customSFXPathDisplay - 0x652b50
 MusicDownloadManager::customSFXPathLeaf - 0x6529f0
 MusicDownloadManager::encodeCustomSFXMappingEntries - 0x653710
@@ -9711,6 +9733,7 @@ ParentalOptionsLayer::layerKey - 0x886740
 ParentalOptionsLayer::objectKey - 0x886720
 ParentalOptionsLayer::onToggle - 0x886690
 ParentalOptionsLayer::pageKey - 0x886700
+UploadActionPopup::~UploadActionPopup - 0x290010
 UploadActionPopup::create - 0x290090
 UploadActionPopup::keyBackClicked - 0x290b20
 UploadActionPopup::closePopup - 0x290a40
@@ -10510,6 +10533,7 @@ SecretLayer2::showCompletedLevel - 0x498ed0
 SecretLayer2::showSecretLevel - 0x499ae0
 SecretLayer2::updateMessageLabel - 0x497020
 SecretLayer2::updateSearchLabel - 0x497100
+SecretLayer3::~SecretLayer3 - 0x49c2b0
 SecretLayer3::create - 0x49c500
 SecretLayer3::scene - 0x499ce0
 SecretLayer3::init - 0x49c5d0
@@ -11252,6 +11276,7 @@ SetupSmartTemplateLayer::init - 0x4e2520
 SetupSmartTemplateLayer::onBack - 0x4e2e00
 SetupSmartTemplateLayer::onClick - 0x4e2e30
 SetupSmartTemplateLayer::onClose - 0x4e3160
+SetupSongTriggerPopup::~SetupSongTriggerPopup - 0x2bf830
 SetupSongTriggerPopup::create - 0x2bfbe0
 SetupSongTriggerPopup::pageChanged - 0x2c0e10
 SetupSongTriggerPopup::onClose - 0x2c0ea0
@@ -11956,6 +11981,8 @@ TimeSpeedControl::create - 0x9776d0
 TimeSpeedControl::init - 0x977750
 TimeSpeedControl::onAudioTimeSpeedToggle - 0x977c50
 TimeSpeedControl::timeSliderChanged - 0x977b30
+TopArtistsLayer::~TopArtistsLayer - 0x2fad70
+TopArtistsLayer::create - 0x2fb0c0
 TopArtistsLayer::init - 0x2fb2d0
 TopArtistsLayer::registerWithTouchDispatcher - 0x2fbc70
 TopArtistsLayer::keyBackClicked - 0x2fbc00
@@ -11970,6 +11997,7 @@ TopArtistsLayer::onNextPage - 0x2fbaa0
 TopArtistsLayer::onPrevPage - 0x2fba80
 TopArtistsLayer::setupLeaderboard - 0x2fbac0
 TopArtistsLayer::updateLevelsLabel - 0x2fc320
+TOSPopup::~TOSPopup - 0x29cfa0
 TOSPopup::create - 0x29d020
 TOSPopup::init - 0x29d200
 TOSPopup::keyBackClicked - 0x29d880
@@ -11977,6 +12005,7 @@ TOSPopup::onClose - 0x29d7f0
 TOSPopup::onPrivacy - 0x29d860
 TOSPopup::onTOS - 0x29d840
 TouchControlEditLayer::TouchControlEditLayer - 0x97c420
+TouchControlEditLayer::~TouchControlEditLayer - 0x979600
 TouchControlEditLayer::create - 0x979480
 TouchControlEditLayer::onEnter - 0x97bb00
 TouchControlEditLayer::onExit - 0x97bc10
@@ -12003,17 +12032,20 @@ TouchControlEditLayer::reloadNodes - 0x97b880
 TouchControlEditLayer::saveTarget - 0x97a7d0
 TouchControlEditLayer::updateHandles - 0x978fa0
 TouchControlEditLayer::updateJumpGuide - 0x9791a0
+TransformTriggerGameObject::~TransformTriggerGameObject - 0x1d6190
 TransformTriggerGameObject::create - 0x1ba470
 TransformTriggerGameObject::triggerObject - 0x1ba5a0
 TransformTriggerGameObject::customObjectSetup - 0x1ba5d0
 TransformTriggerGameObject::getSaveString - 0x1ba9f0
 TransformTriggerGameObject::init - 0x1ba550
+TriggerControlGameObject::~TriggerControlGameObject - 0x1d62e0
 TriggerControlGameObject::create - 0x1d12c0
 TriggerControlGameObject::triggerObject - 0x1d1f80
 TriggerControlGameObject::customObjectSetup - 0x1d1d30
 TriggerControlGameObject::getSaveString - 0x1d1400
 TriggerControlGameObject::init - 0x1d13a0
 TriggerControlGameObject::updateTriggerControlFrame - 0x1d1e20
+TutorialLayer::~TutorialLayer - 0x4d75b0
 TutorialLayer::create - 0x4d7630
 TutorialLayer::init - 0x4d7830
 TutorialLayer::keyBackClicked - 0x4d8260
@@ -12065,6 +12097,8 @@ UILayer::togglePlatformerMode - 0x4c2a70
 UILayer::updateCheckState - 0x4c28e0
 UILayer::updateDualMode - 0x4c2bb0
 UILayer::updateUINodeVisibility - 0x4c3430
+UIObjectSettingsPopup::~UIObjectSettingsPopup - 0x1e730
+UIObjectSettingsPopup::create - 0x5a9a20
 UIObjectSettingsPopup::onCustomToggleTriggerValue - 0x5aa6d0
 UIObjectSettingsPopup::init - 0x5a9b30
 UIOptionsLayer::create - 0x29ef20
@@ -12096,6 +12130,7 @@ UIPOptionsLayer::onReset - 0x2a5630
 UISaveLoadLayer::init - 0x2a2fc0
 UISaveLoadLayer::onLoad - 0x2a39c0
 UISaveLoadLayer::onSave - 0x2a36a0
+UISettingsGameObject::~UISettingsGameObject - 0x1d6190
 UISettingsGameObject::create - 0x1bdb60
 UISettingsGameObject::init - 0x1bdc30
 UISettingsGameObject::customObjectSetup - 0x1bebd0
@@ -12107,12 +12142,15 @@ UndoObject::createWithTransformObjects - 0xd67b0
 UndoObject::init - 0xd6780
 UndoObject::init - 0xd6920
 UndoObject::initWithTransformObjects - 0xd68a0
+UpdateAccountSettingsPopup::~UpdateAccountSettingsPopup - 0x28f070
 UpdateAccountSettingsPopup::create - 0x28ceb0
 UpdateAccountSettingsPopup::keyBackClicked - 0x28fed0
 UpdateAccountSettingsPopup::updateSettingsFinished - 0x28fcc0
 UpdateAccountSettingsPopup::updateSettingsFailed - 0x28fde0
 UpdateAccountSettingsPopup::init - 0x28f3c0
 UpdateAccountSettingsPopup::onClose - 0x28fc30
+UploadListPopup::~UploadListPopup - 0x34f1b0
+UploadListPopup::create - 0x34ee60
 UploadListPopup::keyBackClicked - 0x34ff00
 UploadListPopup::show - 0x34fe90
 UploadListPopup::listUploadFinished - 0x34f990
@@ -12129,13 +12167,16 @@ UploadPopup::init - 0x26e650
 UploadPopup::onClose - 0x26eff0
 UploadPopup::onReturnToLevel - 0x26ed90
 URLCell::URLCell - 0x243410
+URLCell::~URLCell - 0x2435c0
 URLCell::init - 0x243480
 URLCell::draw - 0x2434f0
 URLCell::loadFromObject - 0x22d210
 URLCell::onURL - 0x2434a0
 URLCell::updateBGColor - 0x22d3e0
+URLViewLayer::~URLViewLayer - 0x2a3d80
 URLViewLayer::create - 0x2a4010
 URLViewLayer::init - 0x2a4200
+VideoOptionsLayer::~VideoOptionsLayer - 0x87fe50
 VideoOptionsLayer::create - 0x87c320
 VideoOptionsLayer::init - 0x880110
 VideoOptionsLayer::keyBackClicked - 0x881c80
