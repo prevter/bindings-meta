@@ -6122,7 +6122,6 @@ ScrollingLayer::ccTouchMoved - 0x83dc0
 ScrollingLayer::ccTouchEnded - 0x83ed0
 ScrollingLayer::ccTouchCancelled - 0x83ef0
 ScrollingLayer::getViewRect - 0x83ad0
-SearchButton::~SearchButton - 0x43b6d0
 SearchButton::create - 0x43b5e0
 SearchButton::init - 0x43b710
 SecretLayer::init - 0x572490
