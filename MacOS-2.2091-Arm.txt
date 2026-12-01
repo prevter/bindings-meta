@@ -7490,6 +7490,7 @@ GJGameLevel::create - 0x4955ec
 GJGameLevel::create - 0x497aa0
 GJGameLevel::createWithCoder - 0x4d9c68
 GJGameLevel::demonIconForDifficulty - 0x4dcb94
+GJGameLevel::dtExpandOrder - 0x4d77e4
 GJGameLevel::getLengthKey - 0x4d5554
 GJGameLevel::lengthKeyToString - 0x4d5590
 GJGameLevel::encodeWithCoder - 0x4db398
@@ -7501,7 +7502,6 @@ GJGameLevel::clearPlatformerSave - 0x4d50d0
 GJGameLevel::copyLevelInfo - 0x4d91a8
 GJGameLevel::dataLoaded - 0x4d9cec
 GJGameLevel::dtBumpRun - 0x4d6db0
-GJGameLevel::dtExpandOrder - 0x4d77e4
 GJGameLevel::dtSetCells - 0x4d7350
 GJGameLevel::duplicate - 0x4d46e4
 GJGameLevel::generateSettingsString - 0x4d5b90
@@ -7518,6 +7518,7 @@ GJGameLevel::getUnpackedLevelDescription - 0x4dca80
 GJGameLevel::handleStatsConflict - 0x4a6700
 GJGameLevel::isPlatformer - 0x49e964
 GJGameLevel::levelHasDiamonds - 0x4dcb38
+GJGameLevel::recordDeath - 0x4d79a8
 GJGameLevel::saveNewScore - 0x4d5d00
 GJGameLevel::savePercentage - 0x4d5184
 GJGameLevel::scoreStringToVector - 0x4d634c
@@ -11477,6 +11478,7 @@ ShaderLayer::updateMotionBlurSpeedY - 0x340118
 ShaderLayer::updateShockLineCenter - 0x33e39c
 ShaderLayer::updateShockWaveCenter - 0x33de24
 ShaderLayer::updateZLayer - 0x33b128
+ShardsPage::~ShardsPage - 0x423390
 ShardsPage::init - 0x4236d8
 ShardsPage::registerWithTouchDispatcher - 0x4253c4
 ShardsPage::keyBackClicked - 0x425348

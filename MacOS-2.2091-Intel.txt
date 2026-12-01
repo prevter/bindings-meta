@@ -3475,7 +3475,7 @@ AccountReviewPopup::init - 0x9948b0
 AccountReviewPopup::onHistoryJump - 0x9a1ff0
 AccountReviewPopup::onJumpRow - 0x9a19b0
 AccountReviewPopup::rebuildRows - 0x9a2140
-AchievementBar::~AchievementBar - 0x2435c0
+AchievementBar::~AchievementBar - 0x6f5600
 AchievementBar::create - 0x6f5630
 AchievementBar::setOpacity - 0x6f6f90
 AchievementBar::init - 0x6f56f0
@@ -7490,6 +7490,7 @@ GJGameLevel::create - 0x53e5d0
 GJGameLevel::create - 0x540c90
 GJGameLevel::createWithCoder - 0x588f40
 GJGameLevel::demonIconForDifficulty - 0x58c300
+GJGameLevel::dtExpandOrder - 0x586540
 GJGameLevel::getLengthKey - 0x583ed0
 GJGameLevel::lengthKeyToString - 0x583f10
 GJGameLevel::encodeWithCoder - 0x58a8e0
@@ -7501,7 +7502,6 @@ GJGameLevel::clearPlatformerSave - 0x5839a0
 GJGameLevel::copyLevelInfo - 0x588200
 GJGameLevel::dataLoaded - 0x588fb0
 GJGameLevel::dtBumpRun - 0x585850
-GJGameLevel::dtExpandOrder - 0x586540
 GJGameLevel::dtSetCells - 0x585fb0
 GJGameLevel::duplicate - 0x582c00
 GJGameLevel::generateSettingsString - 0x5844b0
@@ -11477,6 +11477,7 @@ ShaderLayer::updateMotionBlurSpeedY - 0x3ba010
 ShaderLayer::updateShockLineCenter - 0x3b7e60
 ShaderLayer::updateShockWaveCenter - 0x3b7790
 ShaderLayer::updateZLayer - 0x3b4500
+ShardsPage::~ShardsPage - 0x4bfa40
 ShardsPage::init - 0x4bff00
 ShardsPage::registerWithTouchDispatcher - 0x4c1df0
 ShardsPage::keyBackClicked - 0x4c1d80

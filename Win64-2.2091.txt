@@ -3552,6 +3552,7 @@ GJGameLevel::GJGameLevel - 0x217820
 GJGameLevel::~GJGameLevel - 0x261b40
 GJGameLevel::create - 0x261d00
 GJGameLevel::createFromFullSaveString - 0x26a560
+GJGameLevel::dtExpandOrder - 0x265830
 GJGameLevel::lengthKeyToString - 0x2644c0
 GJGameLevel::encodeWithCoder - 0x2690c0
 GJGameLevel::init - 0x263ed0
@@ -3563,7 +3564,6 @@ GJGameLevel::dataLoaded - 0x267a10
 GJGameLevel::dtAppendOrder - 0x265680
 GJGameLevel::dtBumpBucket - 0x265150
 GJGameLevel::dtBumpRun - 0x2653f0
-GJGameLevel::dtExpandOrder - 0x265830
 GJGameLevel::dtParseGlobalBlob - 0x265950
 GJGameLevel::duplicate - 0x263800
 GJGameLevel::getAudioFileName - 0x264790
