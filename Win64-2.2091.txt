@@ -43,6 +43,7 @@ FLAlertLayer::~FLAlertLayer - 0x5a3f0
 FLAlertLayer::create - 0x5a4b0
 FLAlertLayer::create - 0x5a560
 FLAlertLayer::create - 0x5a610
+FLAlertLayer::onEnter - 0x5bcf0
 FLAlertLayer::ccTouchBegan - 0x5b6e0
 FLAlertLayer::ccTouchMoved - 0x5b860
 FLAlertLayer::ccTouchEnded - 0x5b780
@@ -144,6 +145,7 @@ SetupTriggerPopup::updateTouchTriggered - 0x60cb20
 SetupTriggerPopup::updateValue - 0x6138f0
 SetupTriggerPopup::updateValueControls - 0x60f340
 SetupTriggerPopup::valueChanged - 0x60f990
+AccountBanPopup::~AccountBanPopup - 0xa65a0
 AccountBanPopup::keyBackClicked - 0xa6580
 AccountBanPopup::pageChanged - 0xa7990
 AccountBanPopup::onClose - 0xabc00
@@ -397,6 +399,7 @@ AchievementsLayer::onNextPage - 0x97c10
 AchievementsLayer::onPrevPage - 0x97c20
 AdminAbuseEntry::~AdminAbuseEntry - 0x2172b0
 AdminActionConfirmPopup::~AdminActionConfirmPopup - 0xa5190
+AdminActionConfirmPopup::create - 0xa51f0
 AdminActionConfirmPopup::keyBackClicked - 0xa6580
 AdminActionConfirmPopup::onClose - 0xa6530
 AdminActionConfirmPopup::addHelp - 0xa60e0
@@ -1558,7 +1561,6 @@ DeathTrackerOptionsPopup::FLAlert_Clicked - 0x120230
 DeathTrackerOptionsPopup::init - 0x11fbc0
 DeathTrackerOptionsPopup::onClearData - 0x1200c0
 DeathTrackerOptionsPopup::onToggleAutoScroll - 0x120070
-VirtualRowSource::unmountVirtualRow - 0x3f5c0
 DeathTrackerPopup::~DeathTrackerPopup - 0x103af0
 DeathTrackerPopup::create - 0x104370
 DeathTrackerPopup::ccTouchBegan - 0x10e900
@@ -2465,8 +2467,6 @@ FRequestProfilePage::setupCommentsBrowser - 0x212a40
 FRequestProfilePage::untoggleAll - 0x211e70
 FRequestProfilePage::updateModeButtons - 0x211b40
 FRequestProfilePage::updateSelectUI - 0x2103a0
-FriendPickerDelegate::pickerRowState - 0x98e00
-FriendPickerDelegate::pickerCountBase - 0x98e00
 FriendPickerPopup::~FriendPickerPopup - 0xd3780
 FriendPickerPopup::create - 0xe6ab0
 FriendPickerPopup::requestPage - 0x5a3a0
@@ -2535,7 +2535,7 @@ FriendsProfilePage::onUpdate - 0x216e80
 FriendsProfilePage::onViewProfile - 0xe8810
 FriendsProfilePage::sortUsers - 0x214b20
 FriendsProfilePage::updateCountLabel - 0x2145a0
-GameCell::~GameCell - 0x89d10
+GameCell::~GameCell - 0x40070
 GameCell::init - 0x400c0
 GameCell::draw - 0x404f0
 GameCell::loadFromString - 0x400d0
@@ -4409,6 +4409,7 @@ LevelBrowserLayer::updateBackgroundColor - 0x3eb1e0
 LevelBrowserLayer::updatePageLabel - 0x3e6a20
 LevelCell::LevelCell - 0x148990
 LevelCell::~LevelCell - 0x148870
+LevelCell::create - 0x148900
 LevelCell::init - 0x148a50
 LevelCell::draw - 0x14d560
 LevelCell::loadCustomLevelCell - 0x149120
