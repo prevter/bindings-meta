@@ -6052,6 +6052,8 @@ FRequestProfilePage::setupPageInfo - 0x768958
 FRequestProfilePage::forceReloadRequests - 0x768924
 FRequestProfilePage::deleteSelected - 0x767a74
 FRequestProfilePage::init - 0x765698
+FRequestProfilePage::loadPage - 0x76724c
+FRequestProfilePage::onClose - 0x7662ec
 FRequestProfilePage::setupCommentsBrowser - 0x767808
 FRequestProfilePage::untoggleAll - 0x767cb4
 FRequestProfilePage::updatePageArrows - 0x768fa4
@@ -6137,6 +6139,7 @@ GameLevelManager::adminDeleteUserComments - 0x4c1a48
 GameLevelManager::appendModReason - 0x4af2e0
 GameLevelManager::areGauntletsLoaded - 0x4b2778
 GameLevelManager::banUser - 0x4b62a0
+GameLevelManager::blockUser - 0x4ce104
 GameLevelManager::claimNotificationReward - 0x4c95cc
 GameLevelManager::cleanupDailyLevels - 0x4a3df4
 GameLevelManager::createAndGetAccountComments - 0x4bd998
@@ -6248,6 +6251,7 @@ GameLevelManager::getSplitIntFromKey - 0x4b6844
 GameLevelManager::getStarLevelsString - 0x49d698
 GameLevelManager::getStoredLevelComments - 0x4bf034
 GameLevelManager::getStoredOnlineLevels - 0x4a018c
+GameLevelManager::getStoredUserList - 0x4cdf94
 GameLevelManager::getStoredUserMessage - 0x4baeb4
 GameLevelManager::getStoredUserMessageReply - 0x4baedc
 GameLevelManager::getThreadInvites - 0x4c7c24
@@ -6268,6 +6272,7 @@ GameLevelManager::handleItND - 0x47be10
 GameLevelManager::hasDailyStateBeenLoaded - 0x4d2c28
 GameLevelManager::hasDownloadedLevel - 0x4b2fc0
 GameLevelManager::hasDownloadedList - 0x4ad9dc
+GameLevelManager::hasLikedAccountItem - 0x4d173c
 GameLevelManager::hasLikedItem - 0x4d1634
 GameLevelManager::hasLikedItemFullCheck - 0x4d0d7c
 GameLevelManager::hasNewGauntlets - 0x4b2188
@@ -6330,6 +6335,7 @@ GameLevelManager::onSetLevelFeaturedCompleted - 0x47e4c8
 GameLevelManager::onSetLevelStarsCompleted - 0x47e344
 GameLevelManager::onSubmitUserInfoCompleted - 0x4807b4
 GameLevelManager::onSuggestLevelStarsCompleted - 0x485014
+GameLevelManager::onUnblockUserCompleted - 0x48244c
 GameLevelManager::onUpdateDescriptionCompleted - 0x48092c
 GameLevelManager::onUpdateLevelCompleted - 0x47df1c
 GameLevelManager::onUpdateThreadCompleted - 0x491ed8
@@ -6389,6 +6395,7 @@ GameLevelManager::submitUserInfo - 0x4b8294
 GameLevelManager::syncFollowing - 0x4c8eb8
 GameLevelManager::syncFollowListIfNeeded - 0x4c9534
 GameLevelManager::tryGetUsername - 0x497344
+GameLevelManager::unblockUser - 0x4ce634
 GameLevelManager::unrateLevelAdmin - 0x4cbe00
 GameLevelManager::updateDescription - 0x4cf28c
 GameLevelManager::updateLevel - 0x4b4da4
@@ -9371,6 +9378,7 @@ MessagesProfilePage::forceReloadMessages - 0x1c314c
 MessagesProfilePage::setupPageInfo - 0x1c3180
 MessagesProfilePage::deleteSelected - 0x1c25d4
 MessagesProfilePage::init - 0x1c11fc
+MessagesProfilePage::onClose - 0x1c1afc
 MessagesProfilePage::onSentMessages - 0x1c1c28
 MessagesProfilePage::setupCommentsBrowser - 0x1c2d74
 MessagesProfilePage::untoggleAll - 0x1c2bc0
@@ -9913,6 +9921,7 @@ UploadActionPopup::closePopup - 0x234c14
 UploadActionPopup::init - 0x2344fc
 UploadActionPopup::onClose - 0x234910
 UploadActionPopup::showFailMessage - 0x234acc
+UploadActionPopup::showFailMessageOrDismiss - 0x234c50
 UploadActionPopup::showSuccessMessage - 0x234970
 ParentalPrivacyPopup::~ParentalPrivacyPopup - 0x77bccc
 ParentalPrivacyPopup::create - 0x77b538
