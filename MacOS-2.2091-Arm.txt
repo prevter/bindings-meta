@@ -5804,6 +5804,7 @@ EndLevelLayer::getCoinString - 0x41edc0
 EndLevelLayer::getEndText - 0x41f008
 EndLevelLayer::goEdit - 0x420388
 EndLevelLayer::init - 0x41d1c4
+EndLevelLayer::onDeathTracker - 0x41f578
 EndLevelLayer::onEdit - 0x41f304
 EndLevelLayer::onEveryplay - 0x420384
 EndLevelLayer::onHideLayer - 0x41f5ac
@@ -6281,6 +6282,8 @@ GameLevelManager::hasLikedAccountItem - 0x4d173c
 GameLevelManager::hasLikedItem - 0x4d1634
 GameLevelManager::hasLikedItemFullCheck - 0x4d0d7c
 GameLevelManager::hasNewGauntlets - 0x4b2188
+GameLevelManager::invalidateMessages - 0x4bcb80
+GameLevelManager::invalidateRequests - 0x4ccd60
 GameLevelManager::invalidateUserList - 0x4c870c
 GameLevelManager::isDLActive - 0x4a05d0
 GameLevelManager::isFollowingUser - 0x4a41a4
@@ -6417,10 +6420,12 @@ GameLevelManager::resetCommentTimersForLevelID - 0x4c02b0
 GameLevelManager::resetDailyLevelState - 0x4d2bf0
 GameLevelManager::resetGauntlets - 0x4b2798
 GameLevelManager::resetStoredUserInfo - 0x4bae88
+GameLevelManager::resetStoredUserList - 0x4c8ab0
 GameLevelManager::resetTimerForKey - 0x4a0b08
 GameLevelManager::restoreItems - 0x4d2cdc
 GameLevelManager::saveFetchedLevelLists - 0x49a11c
 GameLevelManager::saveFetchedLevels - 0x4995dc
+GameLevelManager::saveGauntlet - 0x4b1d68
 GameLevelManager::saveLevel - 0x49f418
 GameLevelManager::saveLevelList - 0x49a180
 GameLevelManager::saveLocalScore - 0x4a4af4
@@ -6476,9 +6481,11 @@ GameLevelManager::writeSpecialFilters - 0x4ac8a0
 GameLevelManager::onAdminQueueMuteCompleted - 0x48fa88
 GameLevelManager::onAdminQueueUnmuteCompleted - 0x48fbec
 GameLevelOptionsLayer::~GameLevelOptionsLayer - 0x24292c
+GameLevelOptionsLayer::create - 0x242b5c
 GameLevelOptionsLayer::setupOptions - 0x242e88
 GameLevelOptionsLayer::didToggle - 0x242f9c
 GameLevelOptionsLayer::FLAlert_Clicked - 0x243404
+GameLevelOptionsLayer::init - 0x242c78
 GameLevelOptionsLayer::toggleLDM - 0x243324
 GameManager::~GameManager - 0x303838
 GameManager::sharedState - 0x2eeb4c
@@ -6903,6 +6910,8 @@ GameToolbox::touchUnitsForMM - 0x447c38
 GameToolbox::transformColor - 0x44a668
 GameToolbox::transformColor - 0x44a64c
 GauntletLayer::~GauntletLayer - 0x308cd0
+GauntletLayer::create - 0x308f20
+GauntletLayer::scene - 0x309048
 GauntletLayer::keyBackClicked - 0x30b1dc
 GauntletLayer::loadLevelsFinished - 0x30a6c4
 GauntletLayer::loadLevelsFailed - 0x30a858
@@ -10542,8 +10551,10 @@ ProfilePage::onIconInfo - 0x795f38
 ProfilePage::onInfo - 0x796210
 ProfilePage::onMessages - 0x796ec8
 ProfilePage::onModInfo - 0x7960b4
+ProfilePage::onModNotes - 0x795934
 ProfilePage::onMyLevels - 0x796b3c
 ProfilePage::onMyLists - 0x796d08
+ProfilePage::onMyStuff - 0x796048
 ProfilePage::onNextPage - 0x798164
 ProfilePage::onNotifications - 0x797068
 ProfilePage::onPrevPage - 0x798158
@@ -10551,7 +10562,7 @@ ProfilePage::onReportUser - 0x795828
 ProfilePage::onRequests - 0x796fdc
 ProfilePage::onSendMessage - 0x794e80
 ProfilePage::onSettings - 0x7970f0
-ProfilePage::onSocialPage - 0x796048
+ProfilePage::onSocialPage - 0x795f8c
 ProfilePage::onStatInfo - 0x795a4c
 ProfilePage::onUnblockUser - 0x7952c4
 ProfilePage::onUpdate - 0x792100
@@ -12119,10 +12130,12 @@ SpriteDescription::createDescription - 0x4e8a98
 SpriteDescription::initDescription - 0x4e93c0
 SpriteDescription::initDescription - 0x4e966c
 StarInfoPopup::~StarInfoPopup - 0x1ae6ac
+StarInfoPopup::create - 0x79b2e4
 StarInfoPopup::createFromString - 0x7972f4
 StarInfoPopup::createFromStringMoons - 0x797554
 StarInfoPopup::keyBackClicked - 0x79be54
 StarInfoPopup::init - 0x79b4b0
+StarInfoPopup::onClose - 0x79be18
 StartPosBrowser::~StartPosBrowser - 0x3481c0
 StartPosBrowser::create - 0x346cd8
 StartPosBrowser::registerWithTouchDispatcher - 0x348ef8
