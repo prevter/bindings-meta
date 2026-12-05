@@ -6281,6 +6281,7 @@ GameLevelManager::hasDownloadedList - 0x4ad9dc
 GameLevelManager::hasLikedAccountItem - 0x4d173c
 GameLevelManager::hasLikedItem - 0x4d1634
 GameLevelManager::hasLikedItemFullCheck - 0x4d0d7c
+GameLevelManager::hasNewDaily - 0x4b2130
 GameLevelManager::hasNewGauntlets - 0x4b2188
 GameLevelManager::invalidateMessages - 0x4bcb80
 GameLevelManager::invalidateRequests - 0x4ccd60
