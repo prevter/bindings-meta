@@ -4812,6 +4812,12 @@ CurrencyRewardLayer::update - 0x780568
 CurrencyRewardLayer::createObjects - 0x77f894
 CurrencyRewardLayer::createObjectsFull - 0x77f958
 CurrencyRewardLayer::createUnlockObject - 0x77f8fc
+CurrencyRewardLayer::incrementCount - 0x780bb8
+CurrencyRewardLayer::incrementDiamondsCount - 0x780fa8
+CurrencyRewardLayer::incrementMoonsCount - 0x780e58
+CurrencyRewardLayer::incrementSpecialCount1 - 0x781248
+CurrencyRewardLayer::incrementSpecialCount2 - 0x7810f8
+CurrencyRewardLayer::incrementStarsCount - 0x780d08
 CurrencyRewardLayer::init - 0x77d7ec
 CurrencyRewardLayer::pulseSprite - 0x781398
 CurrencySprite::~CurrencySprite - 0x7814c4
@@ -5778,8 +5784,10 @@ EmotePickerPopup::layoutEmoteGrid - 0x7ea548
 EmotePickerPopup::onPickEmote - 0x7ea788
 EmotePickerPopup::refreshEnabled - 0x7e9d00
 EmoteSprite::~EmoteSprite - 0x8357c
+EmoteSprite::createWithDef - 0x7eb420
 EmoteSprite::createWithName - 0x7eb598
 EmoteSprite::defForName - 0x7eb1e0
+EmoteSprite::translateUnicodeEmoji - 0x7eb704
 EmoteSprite::maxEmotesComment - 0x7eb1b0
 EmoteSprite::maxEmotesMessage - 0x7eb1c8
 EmoteSprite::defCount - 0x7eb418
@@ -5787,6 +5795,7 @@ EmoteSprite::defAtIndex - 0x7eb3b4
 EmoteSprite::effectiveLength - 0x7ebe94
 EmoteSprite::fitToHeight - 0x7eb5b8
 EmoteSprite::setColor - 0x7eb6fc
+EmoteSprite::parseTokens - 0x7eba38
 EndLevelLayer::EndLevelLayer - 0x420c4c
 EndLevelLayer::~EndLevelLayer - 0x41d24c
 EndLevelLayer::create - 0x41d130
@@ -6152,6 +6161,7 @@ GameLevelManager::createAndGetAccountComments - 0x4bd998
 GameLevelManager::createAndGetCommentsFull - 0x4bda50
 GameLevelManager::createAndGetLevelComments - 0x4bd578
 GameLevelManager::createAndGetLevelLists - 0x499834
+GameLevelManager::createAndGetLevels - 0x497830
 GameLevelManager::createAndGetMapPacks - 0x49a294
 GameLevelManager::createAndGetScores - 0x49ada8
 GameLevelManager::createNewLevel - 0x495280
@@ -7666,6 +7676,7 @@ GJGameLevel::dataLoaded - 0x4d9cec
 GJGameLevel::dtBumpRun - 0x4d6db0
 GJGameLevel::dtSetCells - 0x4d7350
 GJGameLevel::duplicate - 0x4d46e4
+GJGameLevel::ensureSessionLog - 0x4d8364
 GJGameLevel::generateSettingsString - 0x4d5b90
 GJGameLevel::getAudioFileName - 0x4d5978
 GJGameLevel::getAverageDifficulty - 0x4d5680
@@ -8651,11 +8662,15 @@ LevelAreaLayer::onClickDoor - 0x20c338
 LevelAreaLayer::onEnterTower - 0x20d51c
 LevelAreaLayer::showDialog - 0x20d210
 LevelBadgePopup::~LevelBadgePopup - 0x81c850
+LevelBadgePopup::create - 0x81b838
 LevelBadgePopup::ccTouchBegan - 0x81d24c
 LevelBadgePopup::keyBackClicked - 0x81d414
 LevelBadgePopup::show - 0x81d390
 LevelBadgePopup::loadLevelsFinished - 0x81cb88
 LevelBadgePopup::loadLevelsFailed - 0x81d058
+LevelBadgePopup::buildCell - 0x81ce34
+LevelBadgePopup::init - 0x81c94c
+LevelBadgePopup::onClose - 0x81cdf8
 LevelBindingsLayer::~LevelBindingsLayer - 0x804224
 LevelBindingsLayer::onClose - 0x8041b8
 LevelBindingsLayer::setupTabs - 0x80401c
