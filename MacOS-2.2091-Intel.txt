@@ -5914,7 +5914,7 @@ FindObjectPopup::valueDidChange - 0x906670
 FindObjectPopup::onBuildWindowContent - 0x906060
 FindObjectPopup::onFieldEnter - 0x906850
 FindObjectPopup::init - 0x906000
-FindObjectPopup::onFindStep - 0x9065d
+FindObjectPopup::onFindStep - 0x9065d0
 FindObjectPopup::onOptions - 0x906650
 FindObjectPopup::onSelect - 0x906580
 FMODAudioEngine::~FMODAudioEngine - 0x3c95c0

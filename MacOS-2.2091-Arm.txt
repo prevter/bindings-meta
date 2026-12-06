@@ -6921,8 +6921,8 @@ GameToolbox::touchUnitsForMM - 0x447c38
 GameToolbox::transformColor - 0x44a668
 GameToolbox::transformColor - 0x44a64c
 GauntletLayer::~GauntletLayer - 0x308cd0
-GauntletLayer::create - 0x308f20
-GauntletLayer::scene - 0x309048
+GauntletLayer::create - 0x309048
+GauntletLayer::scene - 0x308f20
 GauntletLayer::keyBackClicked - 0x30b1dc
 GauntletLayer::loadLevelsFinished - 0x30a6c4
 GauntletLayer::loadLevelsFailed - 0x30a858
