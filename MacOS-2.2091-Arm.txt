@@ -3211,6 +3211,7 @@ SetupTriggerPopup::valuePopupClosed - 0x1d1c20
 SetupTriggerPopup::keyDown - 0x1cbf34
 SetupTriggerPopup::addCloseButton - 0x1c9e48
 SetupTriggerPopup::addCustomButton - 0x1cebc8
+SetupTriggerPopup::addEasePreviewButton - 0x1d1610
 SetupTriggerPopup::addHelpButton - 0x1c9ec8
 SetupTriggerPopup::addInfoLabel - 0x1ce594
 SetupTriggerPopup::addObjectsToGroup - 0x1c9c94
@@ -3252,6 +3253,7 @@ SetupTriggerPopup::onCustomEaseArrowUp - 0x1d27b8
 SetupTriggerPopup::onCustomEaseRate - 0x1d2678
 SetupTriggerPopup::onDisableValue - 0x1cdbac
 SetupTriggerPopup::onEase - 0x1d182c
+SetupTriggerPopup::onEasePreview - 0x1d1b84
 SetupTriggerPopup::onEaseRate - 0x1d1508
 SetupTriggerPopup::onMultiTrigger - 0x1ca8e4
 SetupTriggerPopup::onPage - 0x1c9438
@@ -3272,6 +3274,7 @@ SetupTriggerPopup::shouldLimitValue - 0x1cc714
 SetupTriggerPopup::toggleBG - 0x1c9104
 SetupTriggerPopup::toggleCustomEaseRateVisibility - 0x1d2a60
 SetupTriggerPopup::toggleDisableButtons - 0x1cdd90
+SetupTriggerPopup::toggleEaseRateVisibility - 0x1d1ae4
 SetupTriggerPopup::toggleLimitArrowValue - 0x1d0b50
 SetupTriggerPopup::toggleLimitValue - 0x1cc7d4
 SetupTriggerPopup::togglePageArrows - 0x1c94ac
@@ -3283,6 +3286,7 @@ SetupTriggerPopup::updateCustomEaseLabel - 0x1d2920
 SetupTriggerPopup::updateCustomEaseRateLabel - 0x1d1ce4
 SetupTriggerPopup::updateCustomToggleTrigger - 0x1ce4f0
 SetupTriggerPopup::updateEaseLabel - 0x1d1898
+SetupTriggerPopup::updateEaseRateLabel - 0x1d1994
 SetupTriggerPopup::updateEditorLabel - 0x1cab18
 SetupTriggerPopup::updateInputNodeLabel - 0x1d0a74
 SetupTriggerPopup::updateLabel - 0x1ce52c
@@ -5181,9 +5185,11 @@ DungeonBarsSprite::init - 0x408fc4
 DungeonBarsSprite::visit - 0x409048
 DungeonBarsSprite::animateOutBars - 0x407b64
 EasingSelectPopup::~EasingSelectPopup - 0x7c9604
+EasingSelectPopup::create - 0x7c963c
 EasingSelectPopup::update - 0x7ca214
 EasingSelectPopup::onClose - 0x7ca6b8
 EasingSelectPopup::valueDidChange - 0x7ca158
+EasingSelectPopup::init - 0x7c975c
 EditButtonBar::~EditButtonBar - 0x5cd774
 EditButtonBar::create - 0x5cd808
 EditButtonBar::getPage - 0x5ce494
@@ -6367,6 +6373,7 @@ GameLevelManager::onGetLevelListsCompleted - 0x487e94
 GameLevelManager::onGetLevelRateInfoCompleted - 0x4896d4
 GameLevelManager::onGetLevelSaveDataCompleted - 0x484d38
 GameLevelManager::onGetMapPacksCompleted - 0x47d4b4
+GameLevelManager::onGetNewsCompleted - 0x489520
 GameLevelManager::onGetNotificationsCompleted - 0x493430
 GameLevelManager::onGetOnlineLevelsCompleted - 0x47c9c4
 GameLevelManager::onGetSongUsageCompleted - 0x489854
@@ -6382,10 +6389,13 @@ GameLevelManager::onLikeItemCompleted - 0x4803bc
 GameLevelManager::onMuteUserCompleted - 0x494688
 GameLevelManager::onProcessHttpRequestCompleted - 0x476b24
 GameLevelManager::onRateDemonCompleted - 0x486da8
-GameLevelManager::onRateLevelAdminCompleted - 0x758dac
+GameLevelManager::onRateEditorSoundAdminCompleted - 0x494324
+GameLevelManager::onRateLevelAdminCompleted - 0x4899d0
+GameLevelManager::onRateLevelListAdminCompleted - 0x4899d4
 GameLevelManager::onRateStarsCompleted - 0x47e034
 GameLevelManager::onReadFriendRequestCompleted - 0x481d18
 GameLevelManager::onRemoveFriendCompleted - 0x481e1c
+GameLevelManager::onReportContentCompleted - 0x480928
 GameLevelManager::onReportLevelCompleted - 0x4807b8
 GameLevelManager::onRequestThreadMembersCompleted - 0x492840
 GameLevelManager::onRequestUserAccessCompleted - 0x484b5c
