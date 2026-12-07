@@ -5776,6 +5776,8 @@ EmotePickerPopup::~EmotePickerPopup - 0x903c70
 EmotePickerPopup::create - 0x9024e0
 EmotePickerPopup::toggle - 0x902ab0
 EmotePickerPopup::openAt - 0x902b60
+EmotePickerPopup::createPicker - 0x902930
+EmotePickerPopup::togglePicker - 0x902ca0
 EmotePickerPopup::ccTouchBegan - 0x903940
 EmotePickerPopup::keyDown - 0x903b10
 EmotePickerPopup::show - 0x903be0
