@@ -6476,6 +6476,7 @@ GameLevelManager::syncFollowing - 0x5768a0
 GameLevelManager::syncFollowListIfNeeded - 0x576f30
 GameLevelManager::tryGetUsername - 0x540400
 GameLevelManager::unblockUser - 0x57c640
+GameLevelManager::unfollowUser - 0x54e850
 GameLevelManager::unrateLevelAdmin - 0x579b80
 GameLevelManager::updateDescription - 0x57d340
 GameLevelManager::updateLevel - 0x561140
