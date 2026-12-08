@@ -4279,9 +4279,12 @@ CCSpriteCOpacity::createWithSpriteFrame - 0x476ba0
 CCSpriteCOpacity::createWithSpriteFrameName - 0x476c30
 CCSpriteCOpacity::setOpacity - 0x476cd0
 CCSpriteWithHue::~CCSpriteWithHue - 0x8e100
+CCSpriteWithHue::create - 0x6c2c20
+CCSpriteWithHue::create - 0x6c2ce0
 CCSpriteWithHue::createWithSpriteFrame - 0x6c2f80
 CCSpriteWithHue::createWithSpriteFrameName - 0x6c3060
 CCSpriteWithHue::createWithTexture - 0x6c2db0
+CCSpriteWithHue::createWithTexture - 0x6c2eb0
 CCSpriteWithHue::draw - 0x6c3a20
 CCSpriteWithHue::initWithTexture - 0x6c32e0
 CCSpriteWithHue::initWithTexture - 0x6c3350
@@ -9240,7 +9243,14 @@ LevelSettingsObject::shouldUseYSection - 0xda200
 LevelStatsInfoPopup::~LevelStatsInfoPopup - 0x1fd040
 LevelStatsInfoPopup::create - 0x925de0
 LevelStatsInfoPopup::keyBackClicked - 0x927c80
+LevelStatsInfoPopup::buildInfoText - 0x926430
+LevelStatsInfoPopup::buildStatsText - 0x926430
+LevelStatsInfoPopup::decodeProgress - 0x927ab0
 LevelStatsInfoPopup::init - 0x926000
+LevelStatsInfoPopup::onClose - 0x809d1c
+LevelStatsInfoPopup::onNextPage - 0x927620
+LevelStatsInfoPopup::onPrevPage - 0x927600
+LevelStatsInfoPopup::updatePage - 0x927640
 LevelTools::artistForAudio - 0x4fd830
 LevelTools::base64DecodeString - 0x500ba0
 LevelTools::base64EncodeString - 0x500b50
