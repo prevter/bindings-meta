@@ -651,6 +651,7 @@ cocos2d::CCDirector::getWinSize - 0x3e2ba4
 cocos2d::CCDirector::getWinSizeInPixels - 0x3e31ec
 cocos2d::CCDirector::getZEye - 0x3e2fc4
 cocos2d::CCDirector::levelForSceneInStack - 0x3e37d8
+cocos2d::CCDirector::noteInput - 0x3e3c1c
 cocos2d::CCDirector::pause - 0x3e3978
 cocos2d::CCDirector::popScene - 0x3e3560
 cocos2d::CCDirector::popSceneWithTransition - 0x3e35ec
