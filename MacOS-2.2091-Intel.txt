@@ -5700,6 +5700,7 @@ EditorUI::selectedMoveCommand - 0x63b100
 EditorUI::selectObject - 0x5b8760
 EditorUI::selectObjects - 0x5b89e0
 EditorUI::selectObjectsInRect - 0x5b9030
+EditorUI::setCustomMoveStep - 0xe2c0
 EditorUI::setDpadStep - 0x63afe0
 EditorUI::setupCreateMenu - 0x61af40
 EditorUI::setupDeleteMenu - 0x63b320
@@ -6435,6 +6436,7 @@ GameLevelManager::rateLevelAdmin - 0x579b10
 GameLevelManager::rateStars - 0x5614a0
 GameLevelManager::removeDelimiterChars - 0x556560
 GameLevelManager::removeDLFromActive - 0x54a870
+GameLevelManager::removeFriend - 0x57bac0
 GameLevelManager::removeLevelDownloadedKeysFromDict - 0x54e940
 GameLevelManager::removeUserFromList - 0x57c590
 GameLevelManager::replayPlatformerSaveJournal - 0x54cfc0
@@ -10516,6 +10518,7 @@ PlayLayer::showCompleteText - 0x81f20
 PlayLayer::showEndLayer - 0x82b00
 PlayLayer::showHint - 0x883e0
 PlayLayer::showNewBest - 0x82b90
+PlayLayer::showRetryLayer - 0x84250
 PlayLayer::showTwoPlayerGuide - 0x7ec00
 PlayLayer::spawnCircle - 0x819e0
 PlayLayer::spawnFirework - 0x828b0
@@ -10686,9 +10689,12 @@ RenameThreadPopup::threadSearchFailed - 0x950140
 RenameThreadPopup::threadSendFinished - 0x9501e0
 RenameThreadPopup::threadSendFailed - 0x950280
 ReportPopup::~ReportPopup - 0x968860
+ReportPopup::create - 0x9649f0
+ReportPopup::createForUser - 0x9655e0
 ReportPopup::keyBackClicked - 0x967630
 ReportPopup::onClose - 0x967600
 ReportPopup::FLAlert_Clicked - 0x967450
+ReportPopup::init - 0x964b50
 ReportQueuePopup::~ReportQueuePopup - 0x968a10
 ReportQueuePopup::create - 0x968ba0
 ReportQueuePopup::init - 0x968ca0
@@ -10766,6 +10772,10 @@ ScrollableContentLayer::applyContentPosition - 0x96b0e0
 ScrollableContentLayer::ensureOwnedContentNode - 0x96cf10
 ScrollableContentLayer::ensureScrollThumb - 0x96b3f0
 ScrollableContentLayer::handleTouchBegan - 0x96bdb0
+ScrollableContentLayer::handleTouchCancelled - 0x96c7a0
+ScrollableContentLayer::handleTouchEnded - 0x96c5e0
+ScrollableContentLayer::handleTouchMoved - 0x96c1b0
+ScrollableContentLayer::init - 0x96b030
 ScrollableContentLayer::reloadVirtualRows - 0x96d760
 ScrollableContentLayer::scrollTo - 0x96b620
 ScrollableContentLayer::setContentHeight - 0x96b270
