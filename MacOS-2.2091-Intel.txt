@@ -5903,7 +5903,9 @@ GManager::loadDataFromFile - 0x4a5570
 GManager::loadFromCompressedString - 0x4a5090
 GManager::loadFromString - 0x4a4fe0
 GManager::save - 0x4a5110
+GManager::saveGMTo - 0x4a52a0
 GManager::tryLoadData - 0x4a57e0
+GManager::waitForSave - 0x4a5220
 FileSaveManager::sharedState - 0x2f00
 FileSaveManager::init - 0x2f90
 FileSaveManager::firstLoad - 0x2fc0
@@ -8950,6 +8952,7 @@ LevelEditorLayer::updatePreviewParticle - 0xbcc70
 LevelEditorLayer::updatePreviewParticles - 0xc1f30
 LevelEditorLayer::updateToggledGroups - 0xc3250
 LevelEditorLayer::validGroup - 0xb0220
+LevelEditorLayer::waitForAutoSave - 0xa9af0
 LevelFeatureLayer::keyBackClicked - 0x504550
 LevelFeatureLayer::init - 0x503a70
 LevelFeatureLayer::onClose - 0x504220
@@ -9756,6 +9759,7 @@ MusicDownloadManager::importCustomSFXSetup - 0x653bf0
 MusicDownloadManager::incrementPriorityForSong - 0x64b990
 MusicDownloadManager::isDLActive - 0x64b6c0
 MusicDownloadManager::isMusicLibraryLoaded - 0x65cb50
+MusicDownloadManager::isNewsImageDownloaded - 0x663640
 MusicDownloadManager::isResourceSFX - 0x650010
 MusicDownloadManager::isResourceSong - 0x64f9c0
 MusicDownloadManager::isRunningActionForSongID - 0x64b650
@@ -9786,7 +9790,8 @@ MusicDownloadManager::onTryUpdateSFXLibraryCompleted - 0x65f440
 MusicDownloadManager::parseMusicLibrary - 0x65a610
 MusicDownloadManager::parseNewsFeed - 0x661c20
 MusicDownloadManager::parseSFXLibrary - 0x65f910
-MusicDownloadManager::pathForNewsFolder - 0x663510
+MusicDownloadManager::pathForNewsFolder - 0x661ba0
+MusicDownloadManager::pathForNewsImage - 0x663510
 MusicDownloadManager::pathForSFX - 0x650150
 MusicDownloadManager::pathForSFXFolder - 0x650210
 MusicDownloadManager::pathForSong - 0x64eb00
@@ -9860,6 +9865,7 @@ NewsPopup::onBlockClicked - 0x95a610
 NewsPopup::onClose - 0x958f10
 NewsPopup::onNextPage - 0x958f40
 NewsPopup::onPrevPage - 0x958f20
+NewsPopup::prefetchPageImages - 0x95ab50
 NewsPopup::rebuildPage - 0x959040
 NewsPopup::refreshFromManager - 0x958f80
 NewThreadPopup::~NewThreadPopup - 0x944030
@@ -10129,6 +10135,7 @@ PlatformToolbox::activateGameCenter - 0x4bce00
 PlatformToolbox::copyToClipboard - 0x4bdc30
 PlatformToolbox::doesFileExist - 0x4bd450
 PlatformToolbox::downloadAndSavePromoImage - 0x4bd540
+PlatformToolbox::gameDidSave - 0x4bddc0
 PlatformToolbox::getDisplaySize - 0x4bdf20
 PlatformToolbox::getRawPath - 0x4bdb20
 PlatformToolbox::getUniqueUserID - 0x4bcc50

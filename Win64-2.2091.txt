@@ -1026,6 +1026,7 @@ GroupCommandObject2::step - 0x361db0
 GroupCommandObject2::updateAction - 0x361e80
 EffectManagerState::EffectManagerState - 0x503390
 CheckpointObject::CheckpointObject - 0x520f70
+CheckpointObject::~CheckpointObject - 0x521100
 CheckpointObject::init - 0x8b060
 ClearPlatformerSavesOptionsPopup::~ClearPlatformerSavesOptionsPopup - 0x60ac50
 ClearPlatformerSavesOptionsPopup::init - 0xa4510
