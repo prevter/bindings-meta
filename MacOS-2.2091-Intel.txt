@@ -8114,6 +8114,7 @@ GJRotationControl::ccTouchMoved - 0x6414f0
 GJRotationControl::ccTouchEnded - 0x641600
 GJRotationControl::ccTouchCancelled - 0x641730
 GJRotationControl::finishTouch - 0x641260
+GJRotationControl::onApplyAngle - 0x640d20
 GJRotationControl::onToggleLockRotation - 0x640cc0
 GJRotationControl::releaseInputFocus - 0x6410c0
 GJRotationControl::setAngle - 0x640f20
@@ -9246,6 +9247,7 @@ LevelSettingsObject::getIDName - 0xd91b0
 LevelSettingsObject::getSaveString - 0xb3430
 LevelSettingsObject::setupColorsFromLegacyMode - 0xddeb0
 LevelSettingsObject::shouldUseYSection - 0xda200
+LevelSettingsObject::touchIDUsage - 0xd9bc0
 LevelStatsInfoPopup::~LevelStatsInfoPopup - 0x1fd040
 LevelStatsInfoPopup::create - 0x925de0
 LevelStatsInfoPopup::keyBackClicked - 0x927c80
@@ -10619,6 +10621,7 @@ ProfilePage::setupAccountButtons - 0x8a1c20
 ProfilePage::setupComments - 0x89ea50
 ProfilePage::setupCommentsBrowser - 0x89f0c0
 ProfilePage::toggleMainPageVisibility - 0x8a60f0
+ProfilePage::updateFollowButton - 0x8a2d50
 ProfilePage::updateLevelsLabel - 0x8a75d0
 ProgressGameObject::~ProgressGameObject - 0x1d6190
 ProgressGameObject::init - 0x1d0360
