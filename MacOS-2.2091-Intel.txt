@@ -8732,12 +8732,14 @@ LevelBrowserLayer::isCorrect - 0x485730
 LevelBrowserLayer::isSafeType - 0x482770
 LevelBrowserLayer::isVaultType - 0x483ec0
 LevelBrowserLayer::loadPage - 0x4844b0
+LevelBrowserLayer::onBackups - 0x4832f0
 LevelBrowserLayer::onClearSearch - 0x484430
 LevelBrowserLayer::onDeleteAll - 0x483540
 LevelBrowserLayer::onExportSelected - 0x482bc0
 LevelBrowserLayer::onGoToFolder - 0x484050
 LevelBrowserLayer::onGoToPage - 0x482970
 LevelBrowserLayer::onHelp - 0x4873e0
+LevelBrowserLayer::onImportLevels - 0x4832b0
 LevelBrowserLayer::onInfo - 0x483a40
 LevelBrowserLayer::onLevelsImported - 0x483320
 LevelBrowserLayer::onLocalMode - 0x483330
@@ -8750,6 +8752,7 @@ LevelBrowserLayer::onRefresh - 0x483920
 LevelBrowserLayer::onRemoveAllFavorites - 0x483400
 LevelBrowserLayer::onSavedMode - 0x483610
 LevelBrowserLayer::onSearch - 0x484150
+LevelBrowserLayer::onToggleAllObjects - 0x482a80
 LevelBrowserLayer::setSearchObject - 0x4826a0
 LevelBrowserLayer::setupLevelBrowser - 0x485cc0
 LevelBrowserLayer::show - 0x488c10
@@ -9000,6 +9003,7 @@ LevelInfoLayer::onAddToList - 0x2af380
 LevelInfoLayer::onBack - 0x2aeee0
 LevelInfoLayer::onClone - 0x2b13d0
 LevelInfoLayer::onCreatorSettings - 0x2aec60
+LevelInfoLayer::onDeathTracker - 0x2af600
 LevelInfoLayer::onDelete - 0x2b1540
 LevelInfoLayer::onEdit - 0x2acd90
 LevelInfoLayer::onFavorite - 0x2aefe0
@@ -10789,6 +10793,7 @@ ScrollableContentLayer::init - 0x96b030
 ScrollableContentLayer::reloadVirtualRows - 0x96d760
 ScrollableContentLayer::scrollTo - 0x96b620
 ScrollableContentLayer::setContentHeight - 0x96b270
+ScrollableContentLayer::setThumbOpacity - 0x96b7f0
 ScrollableContentLayer::setViewSize - 0x96b4d0
 ScrollableContentLayer::updateVirtualRows - 0x96bad0
 ScrollingLayer::ScrollingLayer - 0x7ffd70
