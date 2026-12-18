@@ -7564,12 +7564,12 @@ GJEffectManager::getAllColorSprites - 0x2c8c80
 GJEffectManager::getColorAction - 0x2c8d60
 GJEffectManager::getColorSprite - 0x2c8f10
 GJEffectManager::getLoadedMoveOffset - 0x2d2740
-GJEffectManager::getMoveCommandNode - 0x2ccf00
+GJEffectManager::getMoveCommandNode - 0x2cf330
 GJEffectManager::getMoveCommandObject - 0x2cf180
 GJEffectManager::getOpacityActionForGroup - 0x2d28b0
 GJEffectManager::getPersistentStateString - 0x2d5550
 GJEffectManager::getSaveString - 0x2d8c00
-GJEffectManager::getTempGroupCommand - 0x2cf330
+GJEffectManager::getTempGroupCommand - 0x2ccf00
 GJEffectManager::handleObjectCollision - 0x2cade0
 GJEffectManager::hasActiveDualTouch - 0x2d43a0
 GJEffectManager::hasBeenTriggered - 0x2d4200
@@ -12569,6 +12569,7 @@ UIOptionsLayer::getValue - 0x2a2910
 UIOptionsLayer::getNode - 0x2a2b90
 UIOptionsLayer::init - 0x2a0280
 UIOptionsLayer::onReset - 0x2a1ed0
+UIOptionsLayer::onSaveLoad - 0x2a2040
 UIOptionsLayer::toggleUIGroup - 0x2a2150
 UIPOptionsLayer::~UIPOptionsLayer - 0x1e730
 UIPOptionsLayer::create - 0x29f040
@@ -12583,6 +12584,7 @@ UIPOptionsLayer::valueDidChange - 0x2a5760
 UIPOptionsLayer::getValue - 0x2a5830
 UIPOptionsLayer::getTouchRect - 0x2a5850
 UIPOptionsLayer::onReset - 0x2a5630
+UISaveLoadLayer::create - 0x2a2280
 UISaveLoadLayer::init - 0x2a2fc0
 UISaveLoadLayer::onLoad - 0x2a39c0
 UISaveLoadLayer::onSave - 0x2a36a0
@@ -12615,6 +12617,7 @@ UploadListPopup::init - 0x34f480
 UploadListPopup::onClose - 0x34fe40
 UploadListPopup::onReturnToList - 0x34fb40
 UploadPopup::~UploadPopup - 0x26e5d0
+UploadPopup::create - 0x26e270
 UploadPopup::keyBackClicked - 0x26f0b0
 UploadPopup::show - 0x26f040
 UploadPopup::levelUploadFinished - 0x26ebe0
