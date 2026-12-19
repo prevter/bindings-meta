@@ -5098,6 +5098,7 @@ DeathTrackerPopup::virtualRowCount - 0x8d73d0
 DeathTrackerPopup::virtualRowHeight - 0x8d7410
 DeathTrackerPopup::mountVirtualRow - 0x8d7450
 DeathTrackerPopup::init - 0x8ca950
+DeathTrackerPopup::onClose - 0x8cd070
 DeathTrackerPopup::refreshGlobal - 0x8d02b0
 DemonFilterSelectLayer::~DemonFilterSelectLayer - 0x70be80
 DemonFilterSelectLayer::create - 0x708450
@@ -6083,7 +6084,10 @@ FRequestProfilePage::forceReloadRequests - 0x872380
 FRequestProfilePage::deleteSelected - 0x871520
 FRequestProfilePage::init - 0x86ef70
 FRequestProfilePage::loadPage - 0x870c20
+FRequestProfilePage::onClearSearch - 0x8701d0
 FRequestProfilePage::onClose - 0x86fca0
+FRequestProfilePage::onGlobalSearch - 0x8700d0
+FRequestProfilePage::onUpdate - 0x870b70
 FRequestProfilePage::setupCommentsBrowser - 0x871280
 FRequestProfilePage::untoggleAll - 0x871780
 FRequestProfilePage::updatePageArrows - 0x872990
@@ -6250,8 +6254,8 @@ GameLevelManager::getLevelLists - 0x55b030
 GameLevelManager::getLevelSaveData - 0x559470
 GameLevelManager::getLikeAccountItemKey - 0x57f850
 GameLevelManager::getLikeItemKey - 0x57f210
+GameLevelManager::getLocalLevel - 0x53e190
 GameLevelManager::getLocalLevelByName - 0x53e050
-GameLevelManager::getLocalLevelList - 0x53e190
 GameLevelManager::getLowestLevelOrder - 0x5469f0
 GameLevelManager::getMainLevel - 0x53db90
 GameLevelManager::getMapPackKey - 0x559a40
@@ -7694,6 +7698,7 @@ GJGameLevel::areCoinsVerified - 0x58c1b0
 GJGameLevel::clearPlatformerSave - 0x5839a0
 GJGameLevel::copyLevelInfo - 0x588200
 GJGameLevel::dataLoaded - 0x588fb0
+GJGameLevel::dtAppendOrder - 0x5863e0
 GJGameLevel::dtBumpRun - 0x585850
 GJGameLevel::dtSetCells - 0x585fb0
 GJGameLevel::duplicate - 0x582c00
