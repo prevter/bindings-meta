@@ -6940,6 +6940,7 @@ GameToolbox::showSaveFileDialog - 0x4f62d0
 GameToolbox::stringFromHSV - 0x4ece30
 GameToolbox::stringSetupToDict - 0x4ed7a0
 GameToolbox::stringSetupToMap - 0x4ed450
+GameToolbox::stripNonBreakingSpaces - 0x4ee050
 GameToolbox::strongColor - 0x4edd70
 GameToolbox::timestampToHumanReadable - 0x4f5850
 GameToolbox::touchUnitsForMM - 0x4e97a0
@@ -8565,6 +8566,7 @@ KeybindCapturePopup::onClose - 0x5b5a60
 KeybindCapturePopup::inputKeySelected - 0x5b5060
 KeybindCapturePopup::keyUp - 0x5b5cd0
 KeybindCapturePopup::init - 0x5b3c50
+KeybindCapturePopup::onRemove - 0x5b4860
 KeybindCapturePopup::updateButtonStates - 0x5b5750
 KeybindCapturePopup::updateChordDisplay - 0x5b48c0
 KeybindCapturePopup::updateConflictLabel - 0x5b5160
