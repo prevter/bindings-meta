@@ -10430,6 +10430,7 @@ PlayerObject::updateTimeMod - 0x3675f8
 PlayerObject::usingWallLimitedMode - 0x382a7c
 PlayerObject::yStartDown - 0x383ff4
 PlayerObject::yStartUp - 0x383fd4
+PlayLayer::PlayLayer - 0x83594
 PlayLayer::~PlayLayer - 0x70bec
 PlayLayer::create - 0x70f44
 PlayLayer::scene - 0x70e94
