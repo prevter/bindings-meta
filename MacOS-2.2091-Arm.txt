@@ -1066,6 +1066,7 @@ cocos2d::CCKeyboardDispatcher::forceRemoveDelegate - 0x199350
 cocos2d::CCKeyboardDispatcher::keyToString - 0x199fc4
 cocos2d::CCKeyboardDispatcher::removeDelegate - 0x199288
 cocos2d::CCKeyboardDispatcher::updateModifierKeys - 0x199fac
+cocos2d::CCKeyboardDispatcher::dispatchToTopDelegate - 0x199b64
 cocos2d::CCKeyboardHandler::~CCKeyboardHandler - 0x3a2e10
 cocos2d::CCKeyboardHandler::handlerWithDelegate - 0x3a2f80
 cocos2d::CCKeyboardHandler::initWithDelegate - 0x3a2f2c
